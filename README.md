@@ -1,4 +1,7 @@
-# WT-Launcher-Mod
+# WT-Launcher-Mod-2020
+
+> **20 款专用**（长安 CS75 PLUS 2020 · 梧桐 S311 · Android 4.4.2）
+> 21 / 22 款（`com.android.launcherWT 1.0.85.f`，Android 9）请看：[WT-Launcher-Mod-2021](https://github.com/a10463981/WT-Launcher-Mod-2021)
 
 > 长安 CS75 PLUS（梧桐车机 S311 / Android 4.4.2）原厂桌面 `com.android.launcherWT` 的白名单与图标定制方案
 >

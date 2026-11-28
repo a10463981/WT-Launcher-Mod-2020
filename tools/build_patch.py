@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-WT-Launcher-Mod 构建脚本
+WT-Launcher-Mod-2020 构建脚本
 ========================
 把白名单 / 图标补丁打进原厂 WT_Launcher.apk，保留原厂签名。
 
